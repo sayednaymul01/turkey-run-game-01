@@ -1,0 +1,31 @@
+/* Turkey Run — page chrome around the canvas. The game itself draws
+   everything on the canvas; this file only centres it on an autumn page. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: #2b1d12;
+  color: #fff3d6;
+  font-family: Georgia, 'Times New Roman', serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#stage { width: min(1280px, 100vw); padding: 12px; }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 4px solid #a06828;
+  border-radius: 12px;
+  background: #ffd9a0;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+}
+#hint {
+  margin: 10px 4px 0;
+  text-align: center;
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  color: #e8d5ae;
+}
